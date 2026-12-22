@@ -1,0 +1,9 @@
+[Unit]
+Description=Sync Stamhoofd contacts to Twizzit
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/kaj/stacks/chiro/stamhoofd-to-twizzit
+ExecStart=/usr/bin/docker compose run --rm stamhoofd-to-twizzit

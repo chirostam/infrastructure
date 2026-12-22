@@ -1,0 +1,11 @@
+[Unit]
+Description=Run stamhoofd-to-twizzit every 6 hours
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=6h
+AccuracySec=5min
+Unit=stamhoofd-to-twizzit.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,16 @@
+name: stamhoofd-to-twizzit
+
+services:
+  stamhoofd-to-twizzit:
+    image: ${APP_IMAGE}
+    env_file:
+      - .env
+    volumes:
+      - stamhoofd_data:/data
+      - stamhoofd_session:/data/session
+      - stamhoofd_screenshots:/data/screenshots
+
+volumes:
+  stamhoofd_data:
+  stamhoofd_session:
+  stamhoofd_screenshots:
